@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fff9f2;
+  --foreground: #422006;
 }
 
 @theme inline {
@@ -14,13 +14,117 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #fff9f2;
+    --foreground: #422006;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.floaty-food {
+  animation:
+    food-float 6.5s ease-in-out infinite,
+    food-rotate 14s ease-in-out infinite,
+    food-scale 4.2s ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.anim-float-1,
+.anim-float-2,
+.anim-float-3,
+.anim-float-4,
+.anim-float-5,
+.anim-float-6 {
+  animation: canteen-float 6s ease-in-out infinite, canteen-tilt 5.5s ease-in-out infinite,
+    canteen-scale 4.5s ease-in-out infinite;
+}
+
+.anim-float-1 {
+  animation-delay: 0s;
+}
+
+.anim-float-2 {
+  animation-delay: 0.4s;
+}
+
+.anim-float-3 {
+  animation-delay: 0.9s;
+}
+
+.anim-float-4 {
+  animation-delay: 1.3s;
+}
+
+.anim-float-5 {
+  animation-delay: 1.8s;
+}
+
+.anim-float-6 {
+  animation-delay: 2.1s;
+}
+
+@keyframes canteen-float {
+  0%,
+  100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-8px) translateX(3px);
+  }
+}
+
+@keyframes canteen-tilt {
+  0%,
+  100% {
+    rotate: -2deg;
+  }
+  50% {
+    rotate: 2deg;
+  }
+}
+
+@keyframes canteen-scale {
+  0%,
+  100% {
+    scale: 1;
+  }
+  50% {
+    scale: 1.05;
+  }
+}
+
+@keyframes food-float {
+  0%,
+  100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-10px) translateX(4px);
+  }
+}
+
+@keyframes food-rotate {
+  0%,
+  100% {
+    rotate: -3deg;
+  }
+  50% {
+    rotate: 3deg;
+  }
+}
+
+@keyframes food-scale {
+  0%,
+  100% {
+    scale: 1;
+  }
+  50% {
+    scale: 1.06;
+  }
 }

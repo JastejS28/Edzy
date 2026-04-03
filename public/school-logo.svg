@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="School logo">
+  <rect width="200" height="200" rx="24" fill="#0f172a" />
+  <circle cx="100" cy="82" r="40" fill="#facc15" />
+  <path d="M54 128h92v14H54z" fill="#e2e8f0" />
+  <text x="100" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">SPS</text>
+</svg>

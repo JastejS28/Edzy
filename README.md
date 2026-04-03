@@ -1,36 +1,135 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# School Canteen Ordering Prototype
 
-## Getting Started
+This is a small frontend prototype for a school canteen digital ordering system, built with Next.js and TypeScript.
 
-First, run the development server:
+The app demonstrates:
+
+- Snack browsing
+- Student creation
+- Order placement
+- Student details with spending and order history
+- Modular, reusable UI components
+
+## Tech Stack
+
+- Next.js (App Router)
+- React + TypeScript
+- Zustand (global state for active student + cart)
+- React Hook Form (form handling and validation)
+- Tailwind CSS (utility-first styling)
+- LocalStorage (students, orders, and persisted cart state)
+- JSON mock data (snacks)
+
+## Setup Instructions
+
+1. Install dependencies
+
+```bash
+npm install
+```
+
+2. Start development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. Open in browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Build, Lint, and Run
 
-## Learn More
+```bash
+npm run lint
+npm run build
+npm run start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Implemented User Flow
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Landing page
+2. Register student
+3. View snacks on menu page
+4. Add items to cart and place order
+5. View students list
+6. Open student detail page for spending + order history
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Assignment Requirement Coverage
 
-## Deploy on Vercel
+### Core Functional Requirements
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Viewing available snacks
+- Implemented on menu page with image, name, description, and price.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2. Creating students
+- Implemented with registration form and auto-generated referral code.
+
+3. Placing orders
+- Implemented through cart flow with quantity controls (1-5), total calculation, and confirmation modal.
+
+4. Viewing student details with spending and past orders
+- Implemented on student detail page with per-order breakdown and total spent.
+
+### Must-Demonstrate Areas
+
+1. Local/global state management
+- Implemented with Zustand in [src/store/useCartStore.ts](src/store/useCartStore.ts).
+
+2. Form handling and validation
+- Implemented with React Hook Form on registration.
+
+3. Component composition and reusability
+- Reusable domain and UI components implemented:
+	- [src/components/domain/SnackCard.tsx](src/components/domain/SnackCard.tsx)
+	- [src/components/domain/StudentListItem.tsx](src/components/domain/StudentListItem.tsx)
+	- [src/components/domain/CartItemRow.tsx](src/components/domain/CartItemRow.tsx)
+	- [src/components/domain/CartSummary.tsx](src/components/domain/CartSummary.tsx)
+	- [src/components/domain/OrderModal.tsx](src/components/domain/OrderModal.tsx)
+
+4. API integration (mocked)
+- Implemented via async wrapper functions in [src/lib/mockApi.ts](src/lib/mockApi.ts).
+
+5. Good UX (navigation/loading/errors)
+- Route-based navigation with shared navbar.
+- Loading and error states are implemented across key pages.
+- Cart confirmation and feedback toasts are included.
+
+## Mock Data and API Approach
+
+No real backend is used in this prototype.
+
+- Snack catalog source: [public/mock/snacks.json](public/mock/snacks.json)
+- API-like async methods: [src/lib/mockApi.ts](src/lib/mockApi.ts)
+- Persistence utilities: [src/lib/storage.ts](src/lib/storage.ts)
+
+The mock API provides equivalents of:
+
+- GET /snacks
+- GET /students
+- GET /students/:id
+- POST /students
+- POST /orders
+
+## Project Structure
+
+- [src/app](src/app): App Router pages
+- [src/components/ui](src/components/ui): Reusable base components
+- [src/components/domain](src/components/domain): Domain-level reusable components
+- [src/lib](src/lib): Mock API, storage, utility logic
+- [src/store](src/store): Zustand state
+- [src/types](src/types): Shared TypeScript models
+
+## Notes for Evaluators
+
+- Bonus implemented:
+	- TypeScript
+	- Responsive layout with Tailwind CSS
+	- Loading/error states
+	- LocalStorage persistence
+- Bonus not implemented:
+	- React Query / SWR (current build uses manual async fetching)
+
+## Submission Files
+
+- This README: [README.md](README.md)

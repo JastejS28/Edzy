@@ -1,0 +1,46 @@
+{
+  "snacks": [
+    {
+      "id": "s1",
+      "name": "Aloo Patties",
+      "price": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=900&q=80",
+      "description": "Crispy baked patties with potato filling"
+    },
+    {
+      "id": "s2",
+      "name": "Paneer Roll",
+      "price": 45,
+      "imageUrl": "https://imgs.search.brave.com/q8aa9Un4wdikFsmH19crJHuVHOAgggtIqzGDMXr9Kp8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9mcmVz/aC1wYW5lZXItcm9s/bC10b21hdG9zLXNh/bGFkLWNoZWVzZS1v/bmlvbnMtaXNvbGF0/ZWQtYnJpZ2h0LWJs/dWUtYmFja2dyb3Vu/ZC1zaWRlLXZpZXct/c2VsZWN0aXZlLWZv/Y3VzLTIzNDI1NzMw/NC5qcGc",
+      "description": "Soft roll filled with spiced paneer"
+    },
+    {
+      "id": "s3",
+      "name": "Veg Sandwich",
+      "price": 35,
+      "imageUrl": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=900&q=80",
+      "description": "Fresh sandwich with veggies and spread"
+    },
+    {
+      "id": "s4",
+      "name": "Samosa",
+      "price": 18,
+      "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2Ftb3NhfGVufDB8fDB8fHww",
+      "description": "Golden fried samosa served hot"
+    },
+    {
+      "id": "s5",
+      "name": "Pasta Cup",
+      "price": 55,
+      "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=900&q=80",
+      "description": "Creamy pasta cup for quick bites"
+    },
+    {
+      "id": "s6",
+      "name": "Cold Coffee",
+      "price": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=80",
+      "description": "Chilled coffee with light foam"
+    }
+  ]
+}
